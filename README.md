@@ -5,13 +5,13 @@
 
 ---
 
-## Download Latest (`v1.0.4`)
+## Download Latest (`v1.0.5`)
 
 | Platform | File | Size | Direct Download |
 |---|---|---|---|
-| **Android (64-bit — Recommended)** | `new-galli-maps-android-arm64-v1.0.4.apk` | 17.7 MB | [Download Android APK](https://github.com/Asim-Upadhyay/new-galli-maps-releases/raw/main/apk/new-galli-maps-android-arm64-v1.0.4.apk) |
-| **Android (Older 32-bit)** | `new-galli-maps-android-armv7-v1.0.4.apk` | 15.4 MB | [Download 32-bit APK](https://github.com/Asim-Upadhyay/new-galli-maps-releases/raw/main/apk/new-galli-maps-android-armv7-v1.0.4.apk) |
-| **iOS (iPhone / iPad)** | `new-galli-maps-ios-unsigned-v1.0.4.ipa` | 7.7 MB | [Download iOS IPA](https://github.com/Asim-Upadhyay/new-galli-maps-releases/raw/main/ipa/new-galli-maps-ios-unsigned-v1.0.4.ipa) |
+| **Android (64-bit — Recommended)** | `new-galli-maps-android-arm64-v1.0.5.apk` | 17.7 MB | [Download Android APK](https://github.com/Asim-Upadhyay/new-galli-maps-releases/raw/main/apk/new-galli-maps-android-arm64-v1.0.5.apk) |
+| **Android (Older 32-bit)** | `new-galli-maps-android-armv7-v1.0.5.apk` | 15.4 MB | [Download 32-bit APK](https://github.com/Asim-Upadhyay/new-galli-maps-releases/raw/main/apk/new-galli-maps-android-armv7-v1.0.5.apk) |
+| **iOS (iPhone / iPad)** | `new-galli-maps-ios-unsigned-v1.0.5.ipa` | 7.7 MB | [Download iOS IPA](https://github.com/Asim-Upadhyay/new-galli-maps-releases/raw/main/ipa/new-galli-maps-ios-unsigned-v1.0.5.ipa) |
 
 ### Quick Install
 - **Android**: Tap **Download Android APK** above → tap the downloaded `.apk` → allow *"Install unknown apps"* if prompted → **Install**.
