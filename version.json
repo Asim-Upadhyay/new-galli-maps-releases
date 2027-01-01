@@ -1,0 +1,9 @@
+{
+  "tag_name": "v1.0.4",
+  "version": "1.0.4",
+  "build_number": 4,
+  "apk_arm64_url": "https://github.com/Asim-Upadhyay/new-galli-maps-releases/raw/main/apk/new-galli-maps-android-arm64-v1.0.4.apk",
+  "apk_armv7_url": "https://github.com/Asim-Upadhyay/new-galli-maps-releases/raw/main/apk/new-galli-maps-android-armv7-v1.0.4.apk",
+  "ipa_url": "https://github.com/Asim-Upadhyay/new-galli-maps-releases/raw/main/ipa/new-galli-maps-ios-unsigned-v1.0.4.ipa",
+  "release_notes": "Live OpenStreetMap & Drone View tiles, free live Nepal search/reverse/OSRM routing, official Galli Maps logo, clean executive UI, compact 17.7 MB arm64 APK, and iOS IPA."
+}
